@@ -21,7 +21,7 @@
     {
       "title": "Tools",
       "description": "Skills for interacting with and using specific apps, command line tools, and other utilities.",
-      "skills": ["atlcli", "r3"]
+      "skills": ["r3"]
     }
   ]
 }
