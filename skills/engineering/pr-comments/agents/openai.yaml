@@ -1,0 +1,4 @@
+interface:
+  display_name: "PR Comments"
+  short_description: "Publish attributed GitHub PR comments and reviews"
+  default_prompt: "Use $pr-comments to publish these findings or replies on the pull request."

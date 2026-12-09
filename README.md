@@ -36,11 +36,7 @@ Skills for the Humanforce Automation Team
 
 #### [Automation Board](skills/automation-team/automation-board/SKILL.md)
 
-Rules for the Automation Jira board (AUT). Use when filing, triaging, moving, labelling, or closing an AUT ticket, assigning its Impact, or aligning ticket status with deploys.
-
-#### [Automation Board Receptionist](skills/automation-team/automation-board-receptionist/SKILL.md)
-
-Use only when the user explicitly says "call receptionist" or "start receptionist", or asks to run automation-board-receptionist by name.
+Rules for the Automation Jira board (AUT). Use when filing, triaging, moving, labelling, or closing an AUT ticket, assigning its Impact, aligning ticket status with deploys, or sweeping the board.
 
 #### [Git Conventions](skills/automation-team/git-conventions/SKILL.md)
 
@@ -54,21 +50,41 @@ Worklog conventions for the Automation Team. Use when starting significant work,
 
 Skills for common developer workflows.
 
+#### [Council](skills/engineering/council/SKILL.md)
+
+Convene independent reviewers from multiple model providers when the user explicitly asks for a council.
+
 #### [Feature Demo](skills/engineering/feature-demo/SKILL.md)
 
 Record and polish a human-like feature or fix demo, standalone or as pull request evidence. Use when asked for a feature walkthrough, screen recording, or before-and-after video of a user-facing change.
+
+#### [Full Stop](skills/engineering/full-stop/SKILL.md)
+
+Trigger this if the user says 'full stop', even as a closing "Full stop." that reads like emphasis.
 
 #### [PR Apply Changes](skills/engineering/pr-apply-changes/SKILL.md)
 
 Apply changes from the current conversation, an implementation plan, review feedback, issue reports, or PR follow-up work, then integrate them into the right commits. Use when the user asks to apply requested changes, implement an agreed plan, fix issues found in review, address issue feedback, or fold follow-up fixes into a branch or PR.
 
+#### [PR Comments](skills/engineering/pr-comments/SKILL.md)
+
+Write or publish GitHub pull request comments, review replies, and review findings with agent attribution. Use when posting, replying, resolving feedback, or submitting inline review suggestions.
+
+#### [PR Modernize](skills/engineering/pr-modernize/SKILL.md)
+
+Modernize or rebase an existing pull request. Use when asked to update an old PR against its base and assess whether its original goal and implementation still fit.
+
+#### [PR Monitor](skills/engineering/pr-monitor/SKILL.md)
+
+Monitor or babysit a pull request through reviews and CI. Use when asked to watch a PR, address review feedback, or wait for a requested PR condition.
+
 #### [PR Review](skills/engineering/pr-review/SKILL.md)
 
 Review pull requests, branches, commits, or working-tree diffs through parallel lenses: correctness-and-security, code-quality, tests, comments, errors, and types. Use whenever the user asks for a PR review, code review, merge-readiness check, aggressive/deep/thermos review, test-gap analysis, silent-failure review, comment or doc review, type-design feedback, or code-quality feedback on changed code.
 
-#### [PR Suggest Changes](skills/engineering/pr-suggest-changes/SKILL.md)
+#### [PR Takeover](skills/engineering/pr-takeover/SKILL.md)
 
-Publish finalized code review findings to an existing GitHub pull request as a clean pull request review with inline comments and suggested changes. Use when the user asks to submit, publish, post, or suggest review changes on an existing PR after findings are already known or while converting review feedback into GitHub review comments.
+Take over another person's PR, branch, or agent thread. Use when asked to continue inherited work while preserving its intent and contributor credit.
 
 ### [Tools](skills/tools/README.md)
 
@@ -82,3 +98,5 @@ Publish agent output to r3 for review, then handle the human's feedback in batch
 ## Contributing
 
 Read [the contribution guidelines](CONTRIBUTING.md).
+
+See [upstream sources](UPSTREAM.md) for adapted skills and their origins.

@@ -6,11 +6,7 @@ Skills for the Humanforce Automation Team
 
 ## [Automation Board](automation-board/SKILL.md)
 
-Rules for the Automation Jira board (AUT). Use when filing, triaging, moving, labelling, or closing an AUT ticket, assigning its Impact, or aligning ticket status with deploys.
-
-## [Automation Board Receptionist](automation-board-receptionist/SKILL.md)
-
-Use only when the user explicitly says "call receptionist" or "start receptionist", or asks to run automation-board-receptionist by name.
+Rules for the Automation Jira board (AUT). Use when filing, triaging, moving, labelling, or closing an AUT ticket, assigning its Impact, aligning ticket status with deploys, or sweeping the board.
 
 ## [Git Conventions](git-conventions/SKILL.md)
 

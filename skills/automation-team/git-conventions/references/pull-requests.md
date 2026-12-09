@@ -18,6 +18,8 @@ Example: `<ticket>: Add minor feature`
 
 ## Body Template
 
+Before opening a PR, look for an existing PR on the branch. Review the diff against its actual base. Check the title, body, and attachments for secrets and private details.
+
 Use this template for writing the PR body:
 
 ```markdown
@@ -44,13 +46,20 @@ Use this template for writing the PR body:
 **Blast Radius:** <one-word description>
 
 <optional: potential ramifications of merge>
+
+> [!NOTE]  
+> Created with <model name> in <harness name>.
 ```
+
+Use the human-readable model name reported by the harness or model catalog. Include subagent models that contributed changes. If the model identity is unavailable, name the harness without guessing.
 
 ## Body Sections
 
 Skip all preambles and keep prose brief. Use the user or project's domain language.
 
 ### Summary
+
+Briefly explain the problem and the solution within this section. Lead with the user's goal rather than a list of implementation details.
 
 Pick the smallest view that makes the key point clear.
 
@@ -170,6 +179,8 @@ Place each visual next to the short text it supports. Keep only the calls, files
 You may use one of these, you may use several, it is unlikely you will use all of them. Use your judgement and don't overwhelm the user.
 
 ### Evidence
+
+Show how you proved the final change. A reproduction, temporary test, command output, or visual capture can provide proof. Keep a permanent test only when it meets the repository's testing bar. If no permanent test meets that bar, state `Tests kept: none` and show the proof.
 
 Recordings and screenshots are S-tier evidence. Put them first in Evidence.
 

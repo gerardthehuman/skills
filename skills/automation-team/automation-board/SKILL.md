@@ -1,6 +1,6 @@
 ---
 name: automation-board
-description: Rules for the Automation Jira board (AUT). Use when filing, triaging, moving, labelling, or closing an AUT ticket, assigning its Impact, or aligning ticket status with deploys.
+description: Rules for the Automation Jira board (AUT). Use when filing, triaging, moving, labelling, or closing an AUT ticket, assigning its Impact, aligning ticket status with deploys, or sweeping the board.
 ---
 
 # Automation Board
@@ -62,3 +62,4 @@ Read the file and follow it:
 
 - **Triage** ([`references/triage.md`](references/triage.md)): file work, log a bug or feature, or flesh out a thin AUT ticket.
 - **Align status** ([`references/align-status.md`](references/align-status.md)): after a deploy, move shipped tickets to Testing or Done.
+- **Sweep** ([`references/sweep.md`](references/sweep.md)): inspect queued tickets in batches and recommend actions. Run only when the user explicitly asks for a board sweep.

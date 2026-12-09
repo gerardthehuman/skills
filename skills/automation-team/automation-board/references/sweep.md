@@ -1,13 +1,8 @@
----
-name: automation-board-receptionist
-description: Use only when the user explicitly says "call receptionist" or "start receptionist", or asks to run automation-board-receptionist by name.
----
-
-# Automation Board Receptionist
+# Sweep
 
 ## Scope
 
-Load `automation-board` and its triage reference for board rules. If the rules or Jira access are unavailable, explain the blocker. Resume only after both are available.
+Read the [board rules](../SKILL.md) and [triage workflow](triage.md). If the rules or Jira access are unavailable, explain the blocker. Resume only after both are available.
 
 By default, sweep tickets queued for triage or work. Use the board rules to identify them. If the user selects another scope, honor it.
 
