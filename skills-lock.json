@@ -1,17 +1,19 @@
 {
-  "version": 1,
   "skills": {
     "asd-ste100": {
-      "source": "plannotator/write-better",
-      "sourceType": "github",
+      "commit": "8f0ed399053508e3f4abda0a58b91c5393f9c871",
+      "computedHash": "06768958b28f8a98a8f647e7a7d4bc56c92f62b74b9d2f6648cf2343169c99dd",
       "skillPath": "skills/asd-ste100/SKILL.md",
-      "computedHash": "799b6a92703b4c6419bbfc95c43fc16cc15c8b58707d97cbd7ec26ed3eb425da"
+      "source": "plannotator/write-better",
+      "sourceType": "github"
     },
     "writing-for-agents": {
-      "source": "mattpocock/skills",
-      "sourceType": "github",
+      "commit": "1fffdf0c54d934d4cde43044cdf7477ec5284dfd",
+      "computedHash": "e79a2476b2417b228922453478d9505a6b9af19f3a412e560728ce62ed3555ca",
       "skillPath": "skills/productivity/writing-for-agents/SKILL.md",
-      "computedHash": "95da47fc97af998e85b7d7e6d57b3ac76727c1e290cfe9ea09005aacb826959f"
+      "source": "mattpocock/skills",
+      "sourceType": "github"
     }
-  }
+  },
+  "version": 2
 }
