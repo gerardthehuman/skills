@@ -4,13 +4,13 @@ This table records the known sources of adapted skills. It gives the last compar
 
 | Skill          | Source(s)                                                      |
 | -------------- | -------------------------------------------------------------- |
-| `pr-monitor`   | [tstack] `babysit-pr` ([1a1d7b07]), including `pr-wait`        |
-| `pr-modernize` | [tstack] `modernize` ([1a1d7b07])                              |
-| `pr-takeover`  | [tstack] `takeover` ([1a1d7b07])                               |
-| `council`      | [tstack] `council` ([1a1d7b07])                                |
-| `full-stop`    | [tstack] `full-stop` ([1a1d7b07]) and `full-send` ([1a1d7b07]) |
+| `pr-monitor`   | [tstack] `babysit-pr` ([1b7c50ec]), including `pr-wait`        |
+| `pr-modernize` | [tstack] `modernize` ([1b7c50ec])                              |
+| `pr-takeover`  | [tstack] `takeover` ([1b7c50ec])                               |
+| `council`      | [tstack] `council` ([1b7c50ec])                                |
+| `full-stop`    | [tstack] `full-stop` ([1b7c50ec]) and `full-send` ([1b7c50ec]) |
 
 [tstack]: https://github.com/t3dotgg/tstack
-[1a1d7b07]: https://github.com/t3dotgg/tstack/tree/1a1d7b076a633d31a33b2f3b984b7f9a9351246d
+[1b7c50ec]: https://github.com/t3dotgg/tstack/tree/1b7c50ecfdd85154180fa0282a75a7f635ea451e
 
 The repository and upstream MIT notices are in [LICENSE](LICENSE).
