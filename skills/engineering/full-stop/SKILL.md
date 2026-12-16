@@ -5,9 +5,9 @@ description: Trigger this if the user says 'full stop', even as a closing "Full 
 
 # Full Stop
 
-Use the [delivery workflow](references/delivery.md). Complete its verification, review, PR, and monitoring steps. Stop before merging.
+Use the [delivery workflow](references/delivery.md). Complete its verification, PR, and monitoring steps. Stop before merging.
 
-This workflow uses `sol-loop`, `pr-monitor`, `pr-comments`, and `git-conventions`. Install these dependencies before use.
+This workflow uses `pr-monitor`, `pr-comments`, and `git-conventions`. Install these dependencies before use.
 
 ## Merge guardrails
 

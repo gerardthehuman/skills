@@ -32,7 +32,7 @@ Read the branch rules and protection for required checks. A missing required che
 
 Use `pr-comments` for comments and replies. Act only within the user's authorization for edits, pushes, and replies. Resolve a thread only after its issue is settled and the reply was posted. If a human reviewer's findings required a push, request a new review once per reviewer and head. Treat repeated feedback as handled unless new evidence changes it.
 
-Keep the PR within the requested scope. Prefer deletion or narrowing over extra guards, compatibility work, or low-value tests. Do not discard unresolved feedback merely because it predates the latest push.
+Keep the PR within the requested scope. Prefer deletion or narrowing over extra guards, compatibility work, or low-value tests. If review fixes grow the PR beyond that scope, stop and ask the user. Do not discard unresolved feedback merely because it predates the latest push.
 
 ## Base and Merge
 
